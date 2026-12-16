@@ -1,0 +1,58 @@
+
+.banner {
+    padding: 60px 24px;
+    text-align: center;
+    color: white;
+    background-color: indianred;
+    font-size: 60px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, Roboto, sans-serif;
+}
+
+.introduccion h2 {
+    margin-bottom: 25px;
+    font-size: 30px
+    font-weight: bold;
+    color: black;
+    font-family: Arial, Helvetica, Roboto, sans-serif;
+}
+
+.intro {
+    font-size: 18px;
+    color: black;
+    font-family: Arial, Helvetica, Roboto, sans-serif;
+}
+
+.carteles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px 28px;
+    max-width: 80px;
+    margin: 0 auto;
+    padding: 40px 60px 100px;
+}
+
+.Cartel {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #f5f5f7;
+    border-radius: 14px;
+    padding: 12px 3px 0;
+    font-size: 13px;
+    color: #6e6e73;
+}
+
+.Cartel:hover {
+}
+
+
+@media (max-width: 600px) {
+    .carteles {
+        padding: 25px 20px 60px;
+    }
+    .carteles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 16px;
+    }
+}
